@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>💖 Happy Birthday Drashti 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Great+Vibes&family=Outfit:wght@300;400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- START OVERLAY -->
+    <div id="start-overlay" class="start-overlay">
+        <div class="overlay-inner">
+            <div class="overlay-hearts">💖</div>
+            <h2 class="overlay-title">A Special Message<br>for You</h2>
+            <p class="overlay-sub">Tap to begin ✨</p>
+            <button id="start-btn" class="magical-button">💖 Start the Magic 💖</button>
+        </div>
+    </div>
+
+    <!-- AUDIO -->
+    <audio id="birthday-song" loop>
+        <source
+            src="Arijit singh super hit song whatsapp status 30 sec  Arijit singh whatsapp status video song  - ZERO Gravity Status.mp3"
+            type="audio/mpeg">
+    </audio>
+
+    <!-- WORLD -->
+    <div class="world" id="canvas">
+
+        <!-- Layer 1: Background sky -->
+        <div class="sky"></div>
+
+        <!-- Layer 2: Particles -->
+        <div class="particles" id="stardust"></div>
+
+        <!-- Layer 3: Corner Photos -->
+        <img src="2401e5fc-baed-48ab-bd11-7aacf4f6f8df.jpg" class="photo ph-tl" alt="">
+        <img src="a4bd1f77-91ac-4e60-ad75-ab4f764d3f12.jpg" class="photo ph-tr" alt="">
+        <img src="8f30f9f1-8eb8-43c0-be01-273f6fc1f555.jpg" class="photo ph-bl" alt="">
+        <img src="d8710fd4-2e14-4d87-b126-e7b7721cdc35.jpg" class="photo ph-br" alt="">
+
+        <!-- Layer 4: Floating cake (hero) -->
+        <div class="cake-zone">
+            <div class="cake-glow"></div>
+            <div class="cake-circle">
+                <img src="heart_shaped_cake_1771529085652.jpg" class="cake-img" alt="Cake">
+            </div>
+            <div class="sparkle-row">✨ 🕯️ ✨</div>
+        </div>
+
+        <!-- Layer 5: Birthday Messages (bottom) -->
+        <div class="msg-area">
+            <div class="msg msg1" id="birthday-msg">
+                💖
+                <h1>Happy Birthday<br>Drashti</h1>
+                💖
+            </div>
+            <div class="msg msg2" id="miracle-msg">
+                ✨ You are my favorite miracle<br>in this universe. ✨
+            </div>
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
